@@ -1,0 +1,54 @@
+# Patient data — NEVER commit
+04_thesis/data/
+*.csv
+*.xlsx
+*.xls
+*_patient_data*
+*_clinic_data*
+*_raw_data*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model files (large)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Credentials
+*.key
+*.pem
+*.env
+secrets.json
+credentials.json
+
+# Logs
+*.log
+logs/
